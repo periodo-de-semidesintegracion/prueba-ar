@@ -51,12 +51,12 @@ body[data-tab=avanzado] .usr{display:none!important}
 </style>
 <section class="band top">
   <h1>Configuración del generador de ruido</h1>
-  <p>Dale forma a cada modo de oído y luego cárgalo al aparato con el botón Cargar al aparato, más abajo. El sonido de esta página se calcula con las mismas operaciones enteras, las mismas secuencias aleatorias y la misma frecuencia de muestreo (32 kHz) que el XIAO, así que lo que escuchas es lo que va a sonar.</p>
+  <p>Hola Laura, modifica los parametros de cada modo para darle la forma que te guste y luego cárgalo al generador de ruido con el botón Cargar al dispositivo, más abajo. El sonido de esta página se calcula con las mismas operaciones enteras, las mismas secuencias aleatorias y la misma frecuencia de muestreo que las del procesador que usa tu generador de ruido asi que suena igual a este.</p>
   <div class="tabs" role="tablist" aria-label="Nivel de configuración">
     <button class="tab" role="tab" id="tab-usuario" data-tab="usuario" aria-selected="true">Usuario</button>
     <button class="tab" role="tab" id="tab-avanzado" data-tab="avanzado" aria-selected="false" tabindex="-1">Avanzado</button>
   </div>
-  <p class="tabnote usr">Elige un modo, ajusta cómo suena y cárgalo al aparato con el botón Cargar al aparato, más abajo.</p>
+  <p class="tabnote usr">Elige un modo, ajusta cómo suena y cárgalo al dispositivo con el botón Cargar al dispositivo, más abajo.</p>
   <p class="tabnote adv">Además de los sonidos: qué modos lleva el aparato y en qué orden, el encendido y el volumen, el LED de batería y el firmware para el Arduino IDE.</p>
   <div class="rig">
     <div class="scope">
@@ -73,7 +73,7 @@ body[data-tab=avanzado] .usr{display:none!important}
       </div>
       <label class="vol">Volumen de escucha <input type="range" id="mon" min="0" max="100" value="25" aria-label="Volumen de escucha"> <span id="monv">25%</span></label>
     </div>
-    <div class="safety">Solo una vista previa en el navegador: empieza con volumen bajo, sobre todo con audífonos in-ear. Los botones − y + funcionan como los del aparato (24 pasos de 1,5 dB y luego silencio). El control de volumen de escucha solo cambia qué tan fuerte suena esta página; el Nivel de cada modo, más abajo, fija su volumen respecto a los demás.</div>
+    <div class="safety">Vista previa en el navegador: empieza con volumen bajo, sobre todo con audífonos. Los botones − y + funcionan como los del dispositivo (24 pasos de 1,5 dB y luego silencio). El control de volumen de escucha solo cambia qué tan fuerte suena esta página; el Nivel de cada modo, más abajo, fija su volumen respecto a los demás.</div>
   </div>
 </section>
 
@@ -141,10 +141,10 @@ textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:1
 </style>
 <section class="band">
   <div class="flash">
-    <h2>Cargar al aparato</h2>
-    <p>Cuando te guste cómo suena, carga esta configuración al generador. Conéctalo al computador con un cable USB-C (que sea de datos, no solo de carga), con el interruptor del aparato <b>apagado</b>, y pulsa <b>Cargar al aparato</b>. Chrome abrirá una ventanita con el aparato (puede llamarse <b>Seeeduino XIAO</b> o <b>Dispositivo serie USB (COM…)</b>): selecciónalo y pulsa <b>Conectar</b>. La primera vez Chrome lo pide dos veces, porque el aparato cambia a modo de grabación.</p>
+    <h2>Cargar al dispositivo</h2>
+    <p>Cuando te guste cómo suena, carga esta configuración al generador. Conéctalo al computador con un cable USB-C (que sea de datos, no solo de carga), con el interruptor del aparato <b>apagado</b>, y pulsa <b>Cargar al dispositivo</b>. Chrome abrirá una ventanita con el nombre del dispositivo (puede llamarse <b>Seeeduino XIAO</b> o <b>Dispositivo serie USB (COM…)</b>): selecciónalo y pulsa <b>Conectar</b>. La primera vez Chrome lo pide dos veces, porque el aparato cambia a modo de grabación.</p>
     <div class="row">
-      <button class="play" id="fgo">Cargar al aparato</button>
+      <button class="play" id="fgo">Cargar al dispositivo</button>
       <button class="play" id="fpage" hidden>Descargar la página para cargar</button>
       <button class="btn" id="fcont" hidden>Continuar</button>
     </div>
@@ -154,7 +154,7 @@ textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:1
       <summary>Si no funciona: cargar arrastrando un archivo</summary>
       <ol class="steps">
         <li>Pulsa <button class="btn" id="fuf2">Descargar noise.uf2</button></li>
-        <li>Con el aparato conectado, une dos veces seguidas y rápido los dos pads RST del XIAO (por ejemplo con unas pinzas). En el computador aparece una unidad nueva llamada <b>Arduino</b>.</li>
+        <li>Con el dispositivo conectado, une dos veces seguidas y rápido los dos pads RST del XIAO (por ejemplo con unas pinzas). En el computador aparece una unidad nueva llamada <b>Arduino</b>.</li>
         <li>Arrastra <code>noise.uf2</code> a esa unidad. El aparato carga los ajustes solo, se reinicia y la unidad desaparece (Windows puede avisar que se desconectó; es normal).</li>
       </ol>
     </details>
